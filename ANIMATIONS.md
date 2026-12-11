@@ -21,5 +21,6 @@ Jessie reacts with a set of animation clips depending on the conversation. Here 
 
 ## Easter egg
 - Singing (plays once)
-
+- Macerena
+- snake dance
 More animations will be added over time. If you have ideas for reactions you would like to see, mention them in the feedback form.
