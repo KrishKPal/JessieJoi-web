@@ -1,6 +1,5 @@
 # Jessie-JOi
-
-Jessie-JOi is a local-first AI companion. A 3D character lives on your screen, talks with you, reacts with expressions and gestures, and remembers what you tell it. No account needed. Your data stays on your device.
+Jessie-JOi web is an early website release of an AI companion featuring an interactive 3D character that talks with you, reacts through expressions and gestures, and remembers your conversations. This is the first version, with more advanced features and improvements planned for future desktop releases. No account required. Your data stays on your device.
 
 Live site: https://jessie-joi-web.vercel.app
 
