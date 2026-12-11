@@ -14,12 +14,11 @@ A few prompts to get a feel for what Jessie can do.
 - "Point at something"
 
 ## Testing memory
-- Tell her your name, then ask later if she remembers
-- Mention something you like, then bring it up again in a new message
+- Tell her your name or mention something you like, then bring it up again in a new message
 
 ## Just for fun
 - Ask her to sing
-- Ask her to stretch
+- Ask her to dance
 - Argue with her about something small and see how she reacts
 
 These are starting points. The more natural you talk, the more natural she responds.
